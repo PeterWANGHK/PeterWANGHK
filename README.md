@@ -32,7 +32,8 @@ Prior to joining HKU, I received the B.Eng. degree (with Honors) in Electronic a
 - 🛡️ **[DREAM – Defensive Risk‑Aware Planner](https://github.com/SAS-HKU/DREAM)**
 - 🛡️ **[SAFE-AD – Social and Risk‑Aware RL for Autonomous Driving](https://github.com/PeterWANGHK/SAFE-AD.git)**
 - 📚 **[HKU DASE Course Materials](https://github.com/SAS-HKU/DASE7505_student)**
-- 🚗 **[Hong Kong traffic long-tail scenario generations](https://peterwanghk.github.io/HK_SOTIF_case_trial/)**  
+- 🚗 **[Hong Kong traffic long-tail scenario generations](https://peterwanghk.github.io/HK_SOTIF_case_trial/)**
+- 🦾 **[Robot Manipulator Safety Filter Demo ](https://peterwanghk.github.io/robot-safety-filter-demo/ )**
 ---
 
 ### 🚀 Research Interests  
